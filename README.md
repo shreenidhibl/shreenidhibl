@@ -13,7 +13,6 @@ Pre-final year **AI & Data Science** student at Easwari Engineering College, Che
 - 🔭 Building AI-driven systems — from RAG pipelines to RL agents
 - 🧠 Content Head @ **DataVerse Technical Club**
 - ☁️ **AWS Certified Cloud Practitioner** (2025)
-- 💡 Hackathon finalist × 3 — BIT Mesra, SRM, VisAIon
 
 ---
 
