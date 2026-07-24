@@ -8,7 +8,7 @@
 
 ## 🎓 About Me
 
-Pre-final year **AI & Data Science** student at Easwari Engineering College, Chennai | CGPA: 8.7
+Final year **AI & Data Science** student at Easwari Engineering College, Chennai | CGPA: 8.8
 
 - 🔭 Building AI-driven systems — from RAG pipelines to RL agents
 - 🧠 Content Head @ **DataVerse Technical Club**
